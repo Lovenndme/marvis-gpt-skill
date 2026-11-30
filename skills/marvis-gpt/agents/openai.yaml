@@ -1,0 +1,4 @@
+interface:
+  display_name: "为 Marvis 配置 GPT"
+  short_description: "在 Windows 或 Mac 上安装本机连接器，为 Marvis 配置真实 GPT 模型"
+  default_prompt: "使用 $marvis-gpt 在我的电脑上为 Marvis 配置 ChatGPT 订阅模型。"

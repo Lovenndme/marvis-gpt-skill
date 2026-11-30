@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Marvis · 账号与模型</title><link rel="stylesheet" href="/panel.css"><script defer src="/panel.js"></script></head>
+<body><main><header><div class="brand" aria-hidden="true">M</div><h1>账号与模型</h1><span class="brandname">Marvis</span></header>
+<p id="notice" class="notice" role="status" hidden></p>
+<section><h2>ChatGPT 账号</h2><div class="card account"><div><strong id="identity">正在连接…</strong><div id="grant" class="muted"></div></div><div class="actions" id="accounts"></div></div></section>
+<section><div class="sectionhead"><h2>已添加的模型</h2><button id="addmodel" class="quiet">添加模型</button></div>
+<div class="card"><div id="picker" class="picker" hidden><label for="modelpick">订阅模型</label><select id="modelpick"></select><div class="actions"><button id="addselected" class="primary">添加</button><button id="refreshmodels">获取模型</button><button id="closepicker">收起</button></div></div><div id="models"></div></div></section>
+<section><div class="sectionhead"><h2>Marvis 连接</h2><span id="running" class="badge">已暂停</span></div>
+<div class="card connect"><div><strong id="recent">尚未收到 Marvis 请求</strong><div id="lasttime" class="muted"></div></div><button id="toggle" class="primary">启用连接</button></div>
+<p class="hint">启用后，此电脑上选用这些模型的 Marvis 聊天和自动任务会使用当前账号的套餐。</p></section>
+<footer><span>个人本机连接器</span><button id="quit">退出连接器</button></footer>
+</main></body></html>

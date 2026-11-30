@@ -1,0 +1,10 @@
+__pycache__/
+node_modules/
+/dist/
+/build/
+*.tmp
+*.sealed
+*.dpapi
+login.*.json
+settings.keychain
+.DS_Store

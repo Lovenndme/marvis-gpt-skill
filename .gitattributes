@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.exe binary
+*.zip binary
+connector/app/auth.cjs text eol=crlf
+connector/tests/auth.test.cjs text eol=crlf
+connector/licenses/*.txt text eol=crlf
